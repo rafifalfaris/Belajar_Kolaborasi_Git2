@@ -1,7 +1,7 @@
 nama = "Rafif Al Faris"
-hobi = "Olahraga dan Musik"
+hobi = "Gaming dan Membaca"
 alamat = "Paremono"
-kota = "Magelang"
+kota = "Kebumen"
 provinsi = "Jawa Tengah"
 
 print("Nama:", nama)
